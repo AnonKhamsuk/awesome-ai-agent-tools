@@ -851,24 +851,6 @@
       ]
     },
     {
-      "id": "ui-tars",
-      "name": "UI-TARS Desktop",
-      "category": "AI & Machine Learning",
-      "github": "https://github.com/bytedance/UI-TARS-desktop",
-      "stars": 30000,
-      "description": "Desktop GUI agent using vision-language model to click, type, and reason about arbitrary GUIs",
-      "install": "Download from GitHub releases",
-      "license": "Apache-2.0",
-      "verified": true,
-      "tags": [
-        "ui-tars",
-        "gui",
-        "vision",
-        "desktop",
-        "bytedance"
-      ]
-    },
-    {
       "id": "claude-flow",
       "name": "Claude-Flow",
       "category": "Agent Orchestration",
@@ -1528,23 +1510,6 @@
       ]
     },
     {
-      "id": "snowflake-mcp",
-      "name": "Snowflake MCP Server",
-      "category": "Databases",
-      "github": "https://github.com/Snowflake-Labs/mcp",
-      "stars": 292,
-      "description": "Official Snowflake MCP server. Query and manage Snowflake data warehouse through MCP protocol.",
-      "install": "npx -y @anthropic/snowflake-mcp",
-      "license": "Apache-2.0",
-      "verified": true,
-      "tags": [
-        "snowflake",
-        "data-warehouse",
-        "sql",
-        "official"
-      ]
-    },
-    {
       "id": "shopify-mcp",
       "name": "Shopify MCP Server",
       "category": "Finance",
@@ -1603,23 +1568,6 @@
         "13f",
         "oauth",
         "remote"
-      ]
-    },
-    {
-      "id": "langfuse-mcp-server",
-      "name": "Langfuse Prompt MCP",
-      "category": "AI & Machine Learning",
-      "github": "https://github.com/langfuse/mcp-server-langfuse",
-      "stars": 166,
-      "description": "Langfuse prompt management through MCP. Version, test, and deploy prompts with observability.",
-      "install": "npx -y langfuse-mcp",
-      "license": "MIT",
-      "verified": true,
-      "tags": [
-        "langfuse",
-        "prompts",
-        "observability",
-        "versioning"
       ]
     },
     {
@@ -2074,24 +2022,6 @@
         "discovery",
         "registry",
         "catalog"
-      ]
-    },
-    {
-      "id": "nexus-mcp",
-      "name": "Nexus-MCP",
-      "category": "Developer Tools",
-      "github": "https://github.com/jaggernaut007/nexus-mcp",
-      "stars": 0,
-      "description": "Unified local MCP server with hybrid search, code graph, and semantic memory. 15 tools, under 350MB RAM, no API keys required. Supports 25+ languages.",
-      "install": "uvx nexus-mcp",
-      "license": "MIT",
-      "verified": false,
-      "tags": [
-        "code-intelligence",
-        "hybrid-search",
-        "semantic-memory",
-        "local-first",
-        "code-graph"
       ]
     },
     {
