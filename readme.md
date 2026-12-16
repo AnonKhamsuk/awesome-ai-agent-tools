@@ -11,7 +11,7 @@
 
 Skills, MCP servers, agent workflows, subagents, hooks, plugins, prompts, and CLI tools for AI coding assistants.
 
-**657** installable components across **8** categories. Every entry is sourced from a real open-source project. Works with Claude Code, OpenCode, Codex, Cursor, Gemini CLI, Copilot, and 30+ AI coding assistants.
+**652** installable components across **8** categories. Every entry is sourced from a real open-source project. Works with Claude Code, OpenCode, Codex, Cursor, Gemini CLI, Copilot, and 30+ AI coding assistants.
 
 ## Contents
 
@@ -26,9 +26,9 @@ Skills, MCP servers, agent workflows, subagents, hooks, plugins, prompts, and CL
 
 ## Skills
 
-98 skills across 9 categories: Development (32) · Productivity (18) · Design (11) · Content (10) · DevOps (9) · Marketing (6) · Testing (5) · Data (5) · Security (2)
+97 skills across 9 categories: Development (32) · Productivity (17) · Design (11) · Content (10) · DevOps (9) · Marketing (6) · Testing (5) · Data (5) · Security (2)
 
-**[Browse all 98 skills in skills/](skills/)** · [catalog.json](skills/catalog.json)
+**[Browse all 97 skills in skills/](skills/)** · [catalog.json](skills/catalog.json)
 
 Top 5 shown:
 
@@ -42,9 +42,9 @@ Top 5 shown:
 
 ## MCPs
 
-170 mcps across 19 categories: Developer Tools (22) · Search (16) · AI & Machine Learning (15) · Agent Orchestration (15) · Communication (13) · Research & Data (13) · Databases (10) · Security (9) · DevOps (8) · Marketing (8) · Browser Automation (7) · Monitoring (7) · Official Reference (6) · Finance (6) · Cloud Platforms (5) · Blockchain (4) · Design (3) · Mobile (2) · Data Engineering (1)
+166 mcps across 19 categories: Developer Tools (21) · Search (16) · Agent Orchestration (15) · Communication (13) · AI & Machine Learning (13) · Research & Data (13) · Databases (9) · Security (9) · DevOps (8) · Marketing (8) · Browser Automation (7) · Monitoring (7) · Official Reference (6) · Finance (6) · Cloud Platforms (5) · Blockchain (4) · Design (3) · Mobile (2) · Data Engineering (1)
 
-**[Browse all 170 mcps in mcps/](mcps/)** · [catalog.json](mcps/catalog.json)
+**[Browse all 166 mcps in mcps/](mcps/)** · [catalog.json](mcps/catalog.json)
 
 Top 5 shown:
 
